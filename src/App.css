@@ -1,0 +1,287 @@
+.auth-container {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    min-height: 100vh;
+}
+
+/* LEFT BANNER */
+
+.auth-banner {
+    background: linear-gradient(
+        145deg,
+        #0b1629,
+        #1c3557
+    );
+    color: white;
+    padding: 45px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.banner-stars {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.banner-content h1 {
+    font-size: clamp(42px, 5vw, 75px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.banner-content p {
+    font-size: 17px;
+    color: #cbd5e1;
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+.secure-text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fbbf24;
+    font-size: 14px;
+    margin-top: 35px;
+}
+
+.copyright {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* RIGHT FORM */
+
+.auth-form-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    padding: 45px;
+}
+
+.auth-form {
+    width: 100%;
+    max-width: 440px;
+}
+
+.eyebrow {
+    color: #b7791f;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.auth-form h2 {
+    font-size: 36px;
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.auth-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dce2ea;
+    border-radius: 8px;
+    padding: 0 14px;
+    min-height: 52px;
+    margin-bottom: 22px;
+    color: #64748b;
+    transition: 0.2s;
+}
+
+.input-group:focus-within {
+    border-color: #1c3557;
+    box-shadow: 0 0 0 3px #1c355710;
+}
+
+.input-group input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #14243e;
+    font-size: 14px;
+}
+
+.password-toggle {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+}
+
+.form-input {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce2ea;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    outline: none;
+    background: white;
+    color: #14243e;
+    font-size: 14px;
+}
+
+.form-input:focus {
+    border-color: #1c3557;
+    box-shadow: 0 0 0 3px #1c355710;
+}
+
+textarea.form-input {
+    resize: vertical;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #14243e;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.2s;
+    margin-top: 15px;
+}
+
+.primary-btn:hover {
+    background: #25466e;
+}
+
+.primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-link {
+    margin-top: 25px;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: #14243e;
+    font-weight: 700;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    padding: 12px;
+    border: 1px solid #fecaca;
+    background: #fef2f2;
+    color: #b91c1c;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.password-hint {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: -8px;
+    margin-bottom: 15px;
+}
+
+/* TEMPORARY DASHBOARD */
+
+.temporary-dashboard {
+    max-width: 650px;
+    margin: 70px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #00000010;
+}
+
+.temporary-dashboard h1 {
+    margin-bottom: 25px;
+}
+
+.temporary-dashboard h2,
+.temporary-dashboard p {
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-banner {
+        min-height: 280px;
+        padding: 30px;
+        gap: 25px;
+    }
+
+    .banner-content h1 {
+        font-size: 40px;
+    }
+
+    .banner-content h1 br {
+        display: none;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+    }
+
+    .copyright,
+    .secure-text {
+        display: none;
+    }
+
+    .auth-form-section {
+        padding: 40px 25px;
+    }
+
+    .auth-form h2 {
+        font-size: 30px;
+    }
+
+    .temporary-dashboard {
+        margin: 25px;
+        padding: 25px;
+    }
+}
